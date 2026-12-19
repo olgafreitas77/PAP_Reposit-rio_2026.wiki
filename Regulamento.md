@@ -1,0 +1,2 @@
+Podes visualizar toda a informação no CAPÍTULO III. Prova de Aptidão profissional do Regulamento dos Cursos Profissionais.
+Link para o [Regulamento](https://drive.google.com/file/d/1-fpPPbI-0WNlgOwt7uPHSRmxRFrdVer5/view)
